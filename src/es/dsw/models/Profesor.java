@@ -10,7 +10,7 @@ public class Profesor {
 		this.apellido2 = apellido2;
 		this.nif = nif;
 	}
-
+	
 	public String getNombre() {
 		return nombre;
 	}
